@@ -116,7 +116,7 @@ CV LAB/
 
 | # | CV Approach Folder | Code File | Original File | Core Techniques / Models | Input Path (relative to implementation folder) | Output Path (relative to implementation folder) |
 |---|---|---|---|---|---|---|
-| 1 | `interactive_2d_affine_transformations` | `interactive_2d_affine_transformations.ipynb` | `1.ipynb` | 2D homogeneous affine matrix (`T @ Sh @ R @ S`), `cv2.warpAffine`, OpenCV mouse & keyboard GUI | Synthetic `500x500` canvas generated in memory | Live OpenCV GUI window (no disk output) |
+| 1 | `interactive_2d_affine_transformations` | `interactive_2d_affine_transformations.ipynb` | `1.ipynb` | 2D homogeneous affine matrix (`T × Sh × R × S`), `cv2.warpAffine`, OpenCV mouse & keyboard GUI | Synthetic `500x500` canvas generated in memory | Live OpenCV GUI window (no disk output) |
 | 2 | `image_restoration_blending_morphing_laplacian` | `image_restoration_blending_morphing_laplacian.ipynb` | `ex 2.ipynb` | Alpha blending, linear morphing, Gaussian unsharp masking, Laplacian edge enhancement, PSNR & SSIM | `image_restoration_blending_morphing_laplacian_input/image_restoration_blending_morphing_laplacian_input_damaged.png`, `..._reference.png` | `image_restoration_blending_morphing_laplacian_output/image_restoration_blending_morphing_laplacian_output_restored.jpg` |
 | 3 | `feature_detectors_comparison_sift_akaze_orb` | `feature_detectors_comparison_sift_akaze_orb.ipynb` | `3.ipynb` | SIFT (`NORM_L2`), AKAZE (`NORM_HAMMING`), ORB (`NORM_HAMMING`), `BFMatcher(crossCheck=True)` | `feature_detectors_comparison_sift_akaze_orb_input/feature_detectors_comparison_sift_akaze_orb_input_landmark1.jpeg`, `..._landmark2.jpeg` | Inline plots & pandas comparison table |
 | 4 | `monocular_depth_midas_watershed_segmentation` | `monocular_depth_midas_watershed_segmentation.ipynb` | `4.ipynb` | `MiDaS_small` (`torch.hub`), Otsu thresholding, distance transform + `peak_local_max`, `cv2.watershed` | `monocular_depth_midas_watershed_segmentation_input/monocular_depth_midas_watershed_segmentation_input.png` | Inline depth map & Watershed detection plots |
@@ -165,7 +165,7 @@ Key libraries used across the lab implementations:
      - Rotation `R(angle)` via `cv2.getRotationMatrix2D`
      - Scaling `S(scale_factor)`
      - Shearing `Sh(shear_x, shear_y)`
-  3. Composes `M = T @ Sh @ R @ S`, slices the `2 × 3` affine matrix, and applies `cv2.warpAffine(..., borderValue=(255, 255, 255))`.
+  3. Composes the combined matrix `M = T × Sh × R × S`, slices the `2 × 3` affine matrix, and applies `cv2.warpAffine(..., borderValue=(255, 255, 255))`.
   4. Handles real-time keyboard (`W/A/S/D` or Arrow keys for translation, `Q/E` for rotation, `+/-` for zoom, `ESC` to quit) and mouse callbacks (left-drag translate, right-drag shear) inside `"Interactive Window"`.
 - **Input Path**: None (generated synthetically at runtime).
 - **Output Path**: None written to disk (displays interactive OpenCV GUI window; includes extra macOS `cv2.waitKey(1)` after `cv2.destroyAllWindows()`).
