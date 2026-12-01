@@ -1,0 +1,14 @@
+artifact_uri: /Users/akash/Desktop/new/runs/mlflow/371590236050860807/528f5d4f5eac4c76933d8fcda457f814/artifacts
+end_time: 1784697354681
+entry_point_name: ''
+experiment_id: '371590236050860807'
+lifecycle_stage: active
+run_id: 528f5d4f5eac4c76933d8fcda457f814
+run_name: neu_det_yolov8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784695513583
+status: 3
+tags: []
+user_id: akash

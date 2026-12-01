@@ -1,0 +1,11 @@
+names:
+- crazing
+- inclusion
+- patches
+- pitted_surface
+- rolled-in_scale
+- scratches
+nc: 6
+path: /Users/akash/Desktop/CV LAB/industrial_defect_detection_yolov8/industrial_defect_detection_yolov8_output/industrial_defect_detection_yolov8_output_yolo_dataset
+train: train/images
+val: validation/images

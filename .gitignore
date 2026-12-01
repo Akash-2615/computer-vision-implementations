@@ -1,0 +1,8 @@
+# macOS & Python caches
+.DS_Store
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+
+# Exceeds GitHub 100 MB single-file limit (237 MB); auto-downloaded by Cell 1 of traffic_video_yolov3_maskrcnn_segmentation.ipynb
+traffic_video_yolov3_maskrcnn_segmentation/traffic_video_yolov3_maskrcnn_segmentation_input/traffic_video_yolov3_maskrcnn_segmentation_input_yolov3.weights
